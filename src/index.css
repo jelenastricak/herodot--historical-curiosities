@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Jelena Stricak Brand Design System */
+
+@layer base {
+  :root {
+    /* Custom dark color scheme */
+    --background: 72 25% 4%;              /* #0e100a */
+    --foreground: 42 50% 78%;             /* #c7ab78 */
+
+    --card: 72 25% 6%;                    /* Slightly lighter than background */
+    --card-foreground: 42 50% 78%;        /* #c7ab78 */
+
+    --popover: 72 25% 6%;
+    --popover-foreground: 42 50% 78%;
+
+    --primary: 42 50% 78%;                /* #c7ab78 */
+    --primary-foreground: 72 25% 4%;      /* #0e100a */
+
+    --secondary: 72 25% 8%;               /* Darker cards */
+    --secondary-foreground: 42 50% 78%;   /* #c7ab78 */
+
+    --muted: 72 25% 10%;                  /* Muted backgrounds */
+    --muted-foreground: 35 45% 25%;       /* #6a451f */
+
+    --accent: 42 50% 78%;                 /* #c7ab78 */
+    --accent-foreground: 72 25% 4%;       /* #0e100a */
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 42 50% 78%;
+
+    --border: 72 25% 12%;                 /* Subtle borders */
+    --input: 72 25% 12%;
+    --ring: 42 50% 78%;                   /* #c7ab78 */
+
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-inter antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-playfair;
+  }
+}
+
+/* Professional shadows and effects */
+@layer utilities {
+  .shadow-professional {
+    box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  }
+
+  .shadow-professional-lg {
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  }
+}
